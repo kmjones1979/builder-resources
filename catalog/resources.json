@@ -4139,5 +4139,26 @@
     ],
     "llmstext": "",
     "subcategory_id": "zk-circuits-privacy"
+  },
+  {
+    "name": "scaffold-agent",
+    "description": "Open-source interactive CLI that scaffolds a full-stack monorepo for onchain AI agents: Foundry or Hardhat for contracts with auto-deploy and ABI generation, and Next.js, Vite, or Python (Google A2A) for the app layer with WalletConnect. Supports optional 1Claw vault-backed secrets, agent wallet generation, and major LLM providers.",
+    "website": "https://scaffoldagent.xyz/",
+    "thumbnail_url": null,
+    "banner_url": null,
+    "twitter": null,
+    "repos": ["https://github.com/1clawAI/scaffold-agent"],
+    "packages": ["https://www.npmjs.com/package/scaffold-agent"],
+    "tags": [
+      "cli",
+      "developer-experience",
+      "foundry",
+      "hardhat",
+      "nextjs",
+      "natural-language-processing",
+      "transaction-signing"
+    ],
+    "llmstext": "",
+    "subcategory_id": "other-ai-resources"
   }
 ]
