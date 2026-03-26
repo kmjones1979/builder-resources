@@ -4139,5 +4139,26 @@
     ],
     "llmstext": "",
     "subcategory_id": "zk-circuits-privacy"
+  },
+  {
+    "name": "1Claw",
+    "description": "Platform for securing AI agents: HSM-backed vault for secrets (fetched at runtime so credentials stay out of prompts and logs), Shroud TEE LLM proxy for traffic inspection and redaction, and an Intents API for policy-guarded transaction signing without exposing private keys. The open-source TypeScript SDK integrates vault, agents, Shroud, x402 payments, and MCP tool definitions for Claude, Cursor, and GPT.",
+    "website": "https://1claw.xyz/",
+    "thumbnail_url": null,
+    "banner_url": null,
+    "twitter": null,
+    "repos": ["https://github.com/1clawAI/1claw-sdk"],
+    "packages": ["https://www.npmjs.com/package/@1claw/sdk"],
+    "tags": [
+      "mcp-server",
+      "sdk",
+      "security",
+      "encryption",
+      "transaction-signing",
+      "api",
+      "privacy-focused"
+    ],
+    "llmstext": "",
+    "subcategory_id": "mcp-servers"
   }
 ]
